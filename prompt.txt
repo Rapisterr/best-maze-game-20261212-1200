@@ -1,0 +1,8 @@
+Make the best maze game for the make.fun bounty best-maze-game-20261212-1200.
+It runs in a desktop browser from static files with no network request,
+played with keyboard and mouse, original and complete.
+Show in screenshots: a maze you can see, a way out marked or worth finding,
+a map that fills as you go, and a run that is timed and counted.
+Hand in main.ts, vendor/makefun-game.ts, game/, 3-4 screenshots and a dossier.
+GitHub-backed entry: public repo with About, badges and bounty link.
+Build it, test it, and submit it without waiting for go-ahead.
